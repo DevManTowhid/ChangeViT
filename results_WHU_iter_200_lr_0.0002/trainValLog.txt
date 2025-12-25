@@ -1,0 +1,2 @@
+
+Epoch	Kappa (val)	IoU (val)	F1 (val)	R (val)	P (val)	OA (val)
